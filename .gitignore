@@ -37,6 +37,7 @@ base_url.txt
 *.sqlite3
 *.mp3
 *.mp4
+*.webm
 *.m4a
 *.wav
 *.avi
@@ -44,8 +45,13 @@ base_url.txt
 *.exe
 wheelhouse/
 downloads/
+runtime/
 frames/
 ocr2/
+ocr/
+samples/
+samples2/
+_extracted*/
 uploads/
 data/
 target/
