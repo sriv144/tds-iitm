@@ -1,0 +1,249 @@
+sigaction(SIGSEGV, { 0x8049090, <>, 0, 0 }, nil) = 0
+sigaction(SIGILL, { 0x8049117, <>, 0, 0 }, nil)  = 0
+--- SIGSEGV (Segmentation fault) ---
+printf("Please enter your 8-digit PIN co"...)    = 36
+--- SIGSEGV (Segmentation fault) ---
+fgets("12345678\n", 64, 0xf7ef6700)              = 0x887763c
+--- SIGSEGV (Segmentation fault) ---
+strcspn("12345678\n", "\r\n")                    = 8
+--- SIGSEGV (Segmentation fault) ---
+strcspn("12345678", "\r\n")                      = 8
+--- SIGSEGV (Segmentation fault) ---
+strcspn("12345678", "\r\n")                      = 8
+--- SIGSEGV (Segmentation fault) ---
+strlen("12345678")                               = 8
+--- SIGSEGV (Segmentation fault) ---
+printf("%d\n", 8)                                = 2
+--- SIGSEGV (Segmentation fault) ---
+strlen("12345678")                               = 8
+--- SIGSEGV (Segmentation fault) ---
+__isoc99_sscanf(0x887763c, 0x82ce096, 0x8877638, 0) = 1
+--- SIGSEGV (Segmentation fault) ---
+printf("Checking PIN...\n")                      = 16
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+gettimeofday(0x8877570, 0)                       = 0
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+printf("Access denied.\n")                       = 15
+--- SIGILL (Illegal instruction) ---
+--- SIGSEGV (Segmentation fault) ---
+exit(1Please enter your 8-digit PIN code:
+8
+Checking PIN...
+Access denied.
+ <no return ...>
++++ exited (status 1) +++

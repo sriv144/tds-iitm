@@ -1,0 +1,56 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / browser automation
+node_modules/
+playwright-report/
+test-results/
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local tunnels, generated endpoints, and temp runtime state
+.vercel/
+.hypothesis/
+endpoint_url.txt
+base_url.txt
+*.log
+*.tmp
+.tmp*
+*.part
+
+# Large/raw/generated artifacts
+*.zip
+*.mat
+*.db
+*.sqlite
+*.sqlite3
+*.mp3
+*.mp4
+*.m4a
+*.wav
+*.avi
+*.mov
+*.exe
+wheelhouse/
+downloads/
+frames/
+ocr2/
+uploads/
+data/
+target/
+
+# Secrets
+.env
+.env.*
+!.env.example

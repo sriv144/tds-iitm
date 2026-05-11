@@ -1,0 +1,16 @@
+{
+  "appName": "q-git-time-travel",
+  "version": "1.59.9",
+  "environment": "development",
+  "settings": {
+    "timeout": 270,
+    "retries": 3,
+    "maxConnections": 21,
+    "debug": false,
+    "logLevel": "debug"
+  },
+  "metadata": {
+    "lastUpdated": "2025-09-19T22:42:09.000Z",
+    "updatedBy": "Alice Smith"
+  }
+}

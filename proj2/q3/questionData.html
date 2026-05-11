@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Solana Trace Lab</title>
+    <style>
+      :root {
+        --bg: #f4efe6;
+        --ink: #162130;
+        --muted: #5c6b7d;
+        --card: rgba(255, 255, 255, 0.82);
+        --line: rgba(22, 33, 48, 0.12);
+        --accent: #cb5a2f;
+        --accent-soft: #ffe1d6;
+        --terminal: #101723;
+        --terminal-ink: #d9ecff;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        color: var(--ink);
+        background:
+          radial-gradient(circle at top left, rgba(203, 90, 47, 0.18), transparent 28%),
+          linear-gradient(135deg, #efe7d9, #f7f3eb 48%, #ede7db);
+      }
+      .page {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+      .hero {
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        overflow: hidden;
+        background: linear-gradient(160deg, #182436, #25364d);
+        color: #f5efe5;
+        box-shadow: 0 24px 60px rgba(21, 24, 33, 0.18);
+      }
+      .hero-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 20px 22px 0 22px;
+        font-size: 12px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: rgba(255, 245, 229, 0.72);
+      }
+      .hero-body {
+        padding: 12px 22px 24px 22px;
+      }
+      h1 {
+        margin: 0 0 8px 0;
+        font-size: 32px;
+        line-height: 1.05;
+        letter-spacing: -0.03em;
+      }
+      .hero p {
+        margin: 0;
+        max-width: 60ch;
+        line-height: 1.6;
+        color: rgba(255, 245, 229, 0.88);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: minmax(300px, 380px) minmax(0, 1fr);
+        gap: 18px;
+        margin-top: 18px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 18px;
+        backdrop-filter: blur(8px);
+      }
+      .label {
+        margin: 0 0 12px 0;
+        font-size: 11px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .qr-wrap {
+        display: grid;
+        place-items: center;
+        min-height: 390px;
+        background:
+          linear-gradient(180deg, rgba(255,255,255,0.88), rgba(248,244,236,0.92)),
+          repeating-linear-gradient(0deg, rgba(22,33,48,0.04), rgba(22,33,48,0.04) 1px, transparent 1px, transparent 18px);
+        border: 1px dashed rgba(22, 33, 48, 0.18);
+        border-radius: 18px;
+        padding: 16px;
+      }
+      .qr-wrap svg {
+        width: min(100%, 340px);
+        height: auto;
+        box-shadow: 0 22px 40px rgba(27, 33, 40, 0.14);
+      }
+      .download {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 14px;
+        padding: 10px 14px;
+        border-radius: 999px;
+        border: 1px solid rgba(22, 33, 48, 0.16);
+        background: white;
+        color: var(--ink);
+        text-decoration: none;
+        font-size: 13px;
+      }
+      .download:hover { border-color: var(--accent); color: var(--accent); }
+      ol.steps {
+        margin: 0;
+        padding-left: 18px;
+        line-height: 1.7;
+      }
+      ol.steps li + li { margin-top: 10px; }
+      .callout {
+        margin-top: 14px;
+        border-radius: 16px;
+        padding: 12px 14px;
+        background: var(--accent-soft);
+        border: 1px solid rgba(203, 90, 47, 0.18);
+        color: #68311f;
+        font-size: 14px;
+        line-height: 1.55;
+      }
+      .terminal {
+        margin-top: 14px;
+        border-radius: 16px;
+        border: 1px solid rgba(255,255,255,0.06);
+        background: var(--terminal);
+        color: var(--terminal-ink);
+        padding: 14px;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+        font-size: 12px;
+        line-height: 1.55;
+        overflow-x: auto;
+      }
+      .masked {
+        margin-top: 14px;
+        padding: 16px;
+        border-radius: 16px;
+        background: rgba(255, 255, 255, 0.72);
+        border: 1px solid rgba(22, 33, 48, 0.08);
+      }
+      .masked code, .terminal code {
+        font-size: 12px;
+        word-break: break-all;
+        font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+      }
+      .gap {
+        color: var(--accent);
+        letter-spacing: 0.16em;
+        font-weight: 700;
+      }
+      .foot {
+        margin-top: 18px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+      @media (max-width: 860px) {
+        .grid { grid-template-columns: 1fr; }
+        .qr-wrap { min-height: 320px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <section class="hero">
+        <div class="hero-head">
+          <span>Project 2 / Forensics</span>
+          <span>Verified against Helius Devnet RPC</span>
+        </div>
+        <div class="hero-body">
+          <h1>Damaged QR Solana Trace</h1>
+          <p>
+            The QR symbol below has its top-left half erased diagonally. Repair it, scan it, recover the hidden
+            seven-character fragment, match it against the signature catalog, and then inspect the winning transaction
+            on Solana Devnet.
+          </p>
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="card">
+          <p class="label">Damaged Artifact</p>
+          <div class="qr-wrap"><svg id="damaged-qr" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 406 406" role="img" aria-label="Damaged QR code containing a seven-character Solana signature fragment"><rect width="406" height="406" fill="#ffffff"/><path d="M56,56h14v14h-14z M70,56h14v14h-14z M84,56h14v14h-14z M98,56h14v14h-14z M112,56h14v14h-14z M126,56h14v14h-14z M140,56h14v14h-14z M168,56h14v14h-14z M182,56h14v14h-14z M224,56h14v14h-14z M252,56h14v14h-14z M266,56h14v14h-14z M280,56h14v14h-14z M294,56h14v14h-14z M308,56h14v14h-14z M322,56h14v14h-14z M336,56h14v14h-14z M56,70h14v14h-14z M140,70h14v14h-14z M182,70h14v14h-14z M224,70h14v14h-14z M252,70h14v14h-14z M336,70h14v14h-14z M56,84h14v14h-14z M84,84h14v14h-14z M98,84h14v14h-14z M112,84h14v14h-14z M140,84h14v14h-14z M196,84h14v14h-14z M224,84h14v14h-14z M252,84h14v14h-14z M280,84h14v14h-14z M294,84h14v14h-14z M308,84h14v14h-14z M336,84h14v14h-14z M56,98h14v14h-14z M84,98h14v14h-14z M98,98h14v14h-14z M112,98h14v14h-14z M140,98h14v14h-14z M168,98h14v14h-14z M182,98h14v14h-14z M224,98h14v14h-14z M252,98h14v14h-14z M280,98h14v14h-14z M294,98h14v14h-14z M308,98h14v14h-14z M336,98h14v14h-14z M56,112h14v14h-14z M84,112h14v14h-14z M98,112h14v14h-14z M112,112h14v14h-14z M140,112h14v14h-14z M196,112h14v14h-14z M210,112h14v14h-14z M252,112h14v14h-14z M280,112h14v14h-14z M294,112h14v14h-14z M308,112h14v14h-14z M336,112h14v14h-14z M56,126h14v14h-14z M140,126h14v14h-14z M182,126h14v14h-14z M224,126h14v14h-14z M252,126h14v14h-14z M336,126h14v14h-14z M56,140h14v14h-14z M70,140h14v14h-14z M84,140h14v14h-14z M98,140h14v14h-14z M112,140h14v14h-14z M126,140h14v14h-14z M140,140h14v14h-14z M168,140h14v14h-14z M196,140h14v14h-14z M224,140h14v14h-14z M252,140h14v14h-14z M266,140h14v14h-14z M280,140h14v14h-14z M294,140h14v14h-14z M308,140h14v14h-14z M322,140h14v14h-14z M336,140h14v14h-14z M210,154h14v14h-14z M84,168h14v14h-14z M112,168h14v14h-14z M126,168h14v14h-14z M140,168h14v14h-14z M168,168h14v14h-14z M182,168h14v14h-14z M196,168h14v14h-14z M210,168h14v14h-14z M224,168h14v14h-14z M238,168h14v14h-14z M294,168h14v14h-14z M336,168h14v14h-14z M84,182h14v14h-14z M98,182h14v14h-14z M154,182h14v14h-14z M210,182h14v14h-14z M224,182h14v14h-14z M238,182h14v14h-14z M252,182h14v14h-14z M266,182h14v14h-14z M294,182h14v14h-14z M308,182h14v14h-14z M322,182h14v14h-14z M336,182h14v14h-14z M56,196h14v14h-14z M84,196h14v14h-14z M98,196h14v14h-14z M140,196h14v14h-14z M154,196h14v14h-14z M168,196h14v14h-14z M182,196h14v14h-14z M196,196h14v14h-14z M210,196h14v14h-14z M238,196h14v14h-14z M280,196h14v14h-14z M294,196h14v14h-14z M322,196h14v14h-14z M336,196h14v14h-14z M56,210h14v14h-14z M84,210h14v14h-14z M98,210h14v14h-14z M238,210h14v14h-14z M252,210h14v14h-14z M280,210h14v14h-14z M322,210h14v14h-14z M336,210h14v14h-14z M56,224h14v14h-14z M98,224h14v14h-14z M112,224h14v14h-14z M126,224h14v14h-14z M140,224h14v14h-14z M168,224h14v14h-14z M182,224h14v14h-14z M210,224h14v14h-14z M280,224h14v14h-14z M294,224h14v14h-14z M308,224h14v14h-14z M336,224h14v14h-14z M168,238h14v14h-14z M182,238h14v14h-14z M210,238h14v14h-14z M322,238h14v14h-14z M336,238h14v14h-14z M56,252h14v14h-14z M70,252h14v14h-14z M84,252h14v14h-14z M98,252h14v14h-14z M112,252h14v14h-14z M126,252h14v14h-14z M140,252h14v14h-14z M196,252h14v14h-14z M238,252h14v14h-14z M266,252h14v14h-14z M280,252h14v14h-14z M294,252h14v14h-14z M308,252h14v14h-14z M322,252h14v14h-14z M336,252h14v14h-14z M56,266h14v14h-14z M140,266h14v14h-14z M168,266h14v14h-14z M224,266h14v14h-14z M238,266h14v14h-14z M252,266h14v14h-14z M266,266h14v14h-14z M294,266h14v14h-14z M336,266h14v14h-14z M56,280h14v14h-14z M84,280h14v14h-14z M98,280h14v14h-14z M112,280h14v14h-14z M140,280h14v14h-14z M168,280h14v14h-14z M182,280h14v14h-14z M294,280h14v14h-14z M322,280h14v14h-14z M336,280h14v14h-14z M56,294h14v14h-14z M84,294h14v14h-14z M98,294h14v14h-14z M112,294h14v14h-14z M140,294h14v14h-14z M182,294h14v14h-14z M196,294h14v14h-14z M210,294h14v14h-14z M224,294h14v14h-14z M238,294h14v14h-14z M252,294h14v14h-14z M280,294h14v14h-14z M294,294h14v14h-14z M308,294h14v14h-14z M322,294h14v14h-14z M56,308h14v14h-14z M84,308h14v14h-14z M98,308h14v14h-14z M112,308h14v14h-14z M140,308h14v14h-14z M168,308h14v14h-14z M196,308h14v14h-14z M224,308h14v14h-14z M238,308h14v14h-14z M266,308h14v14h-14z M280,308h14v14h-14z M308,308h14v14h-14z M336,308h14v14h-14z M56,322h14v14h-14z M140,322h14v14h-14z M182,322h14v14h-14z M238,322h14v14h-14z M252,322h14v14h-14z M266,322h14v14h-14z M322,322h14v14h-14z M56,336h14v14h-14z M70,336h14v14h-14z M84,336h14v14h-14z M98,336h14v14h-14z M112,336h14v14h-14z M126,336h14v14h-14z M140,336h14v14h-14z M196,336h14v14h-14z M210,336h14v14h-14z M266,336h14v14h-14z M280,336h14v14h-14z M294,336h14v14h-14z M322,336h14v14h-14z M336,336h14v14h-14z" fill="#000000"/><polygon points="0,0 406,0 0,406" fill="#ffffff"/></svg></div>
+        </section>
+
+        <section class="card">
+          <p class="label">Mission</p>
+          <ol class="steps">
+            <li>Repair the QR code so a scanner can read it. The payload is exactly <strong>7 ASCII characters</strong>.</li>
+            <li>Insert those 7 characters into the masked signature shown below.</li>
+            <li>Query Helius Devnet RPC with the completed full signature.</li>
+            <li>Submit only the <code>from</code>, <code>to</code>, and <code>amount</code> from that transaction.</li>
+          </ol>
+          <div class="callout">
+            You are only given the damaged QR and a masked transaction signature. The hidden seven-character code belongs in the middle gap.
+          </div>
+          <div class="masked">
+            <p class="label">Masked Signature</p>
+            <code>4dbpjPcQc2cgJe4Cj6QdwZmsXjxS6TRxjiLA7mY2vBQrGcZd<span class="gap">-------</span>EtqPZhZoAvoWgWYTCSPuA9f1FA3xqWbLE</code>
+          </div>
+        </section>
+      </div>
+      <p class="foot">Submit the amount in SOL. Lamports are also accepted by the backend, but SOL is the canonical format shown by the exercise.</p>
+    </div>
+    <script>
+      const downloadLink = document.getElementById("download-svg");
+      const svg = document.getElementById("damaged-qr");
+      downloadLink.addEventListener("click", (event) => {
+        event.preventDefault();
+        const blob = new Blob([svg.outerHTML], { type: "image/svg+xml" });
+        const url = URL.createObjectURL(blob);
+        const anchor = document.createElement("a");
+        anchor.href = url;
+        anchor.download = "damaged-solana-qr.svg";
+        anchor.click();
+        setTimeout(() => URL.revokeObjectURL(url), 250);
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+name: ruff-ci
+
+on: [pull_request]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install ruff 0.4.4
+        run: pip install ruff==0.4.4
+
+      - name: Run ruff check and format
+        run: ruff check . && ruff format --check .

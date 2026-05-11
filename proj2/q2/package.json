@@ -1,0 +1,16 @@
+{
+  "name": "tds-proj2-q2-precision-transfer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "send": "node scripts/send_precision_transfer.mjs",
+    "balance": "node scripts/check_balance.mjs"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0",
+    "dotenv": "^17.2.3"
+  }
+}
+

@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Discourse Knowledge Base Analysis</title>
+    <style>
+      :root {
+        --bg: #ffffff; --card: #f8fafc; --text: #1e293b;
+        --muted: #64748b; --primary: #2563eb; --border: #e2e8f0;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0f172a; --card: #1e293b; --text: #f1f5f9;
+          --muted: #94a3b8; --primary: #60a5fa; --border: #334155;
+        }
+      }
+      body { font-family: system-ui, sans-serif; background: var(--bg); color: var(--text); padding: 1.5rem; margin: 0; }
+      .container { max-width: 860px; margin: 0 auto; }
+      h1 { font-size: 1.2rem; margin-bottom: 0.5rem; border-bottom: 2px solid var(--border); padding-bottom: 0.5rem; }
+      .info { background: #eff6ff; border-left: 4px solid #3b82f6; padding: 0.75rem 1rem; border-radius: 6px; margin-bottom: 1.5rem; font-size: 0.875rem; }
+      @media (prefers-color-scheme: dark) { .info { background: #1e3a8a; } }
+      .info p { margin: 0.25rem 0; }
+      .important-note { background: #fef2f2; border-left: 4px solid #dc2626; padding: 0.9rem 1rem; border-radius: 6px; margin-bottom: 1.5rem; font-size: 0.875rem; }
+      @media (prefers-color-scheme: dark) { .important-note { background: #7f1d1d; } }
+      .important-note p { margin: 0; }
+      .question-item { background: var(--card); border: 1px solid var(--border); padding: 1rem; border-radius: 8px; margin-bottom: 0.75rem; }
+      .q-header { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.5rem; flex-wrap: wrap; }
+      .q-num { background: var(--text); color: var(--bg); font-weight: bold; font-size: 0.7rem; padding: 0.1rem 0.4rem; border-radius: 3px; }
+      .q-theme { color: var(--primary); font-size: 0.78rem; font-weight: 700; }
+      .q-type { color: var(--muted); font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; }
+      .q-text { margin: 0; font-size: 0.92rem; line-height: 1.55; }
+      .q-text strong { color: var(--primary); }
+      .api-note { font-size: 0.8rem; color: var(--muted); background: var(--card); border: 1px solid var(--border); padding: 0.75rem; border-radius: 6px; margin-top: 1.5rem; }
+      .api-note code { background: var(--bg); padding: 0.15rem 0.35rem; border-radius: 3px; font-size: 0.8rem; color: var(--primary); border: 1px solid var(--border); }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Discourse Knowledge Base Analysis — 50 Tasks</h1>
+      <div class="info">
+        <p><strong>Data Source:</strong> IIT Madras BS Degree Discourse forum (discourse.onlinedegree.iitm.ac.in)</p>
+        <p>Each question refers to posts in a specific course's knowledge-base category. Use the Discourse JSON API or browse the forum to extract the required statistics. Answers are based on data available as of 2026-04-25, and some count-style prompts may require a compound format such as <code>7-184532</code> when stated in the question.</p>
+      </div>
+      <div class="important-note">
+        <p><strong>Important Note:</strong> If you do not have access to some courses in Discourse, you will need to collaborate with peers who do have access to those courses.</p>
+      </div>
+      <div class="questions">
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 1</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"ET doubt - syllabus"</strong> in the <strong>System Commands</strong> Discourse category was posted by <strong>Vigneshwar_2006</strong> on <strong>2025-12-16</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 2</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Do I have to give execution permission before running synchro eval?"</strong> in the <strong>System Commands</strong> Discourse category was posted by <strong>SarthakJalota</strong> on <strong>2026-02-11</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 3</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Clarification Needed on OPPE Score"</strong> in the <strong>System Commands</strong> Discourse category was posted by <strong>kingmancheste</strong> on <strong>2025-08-19</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 4</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>System Commands</strong> Discourse category, the <strong>solved</strong> topic <strong>"Please share the command for checking the test cases in oppe"</strong> (posted by <strong>25dp1000034</strong> on <strong>2025-08-15</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 5</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Related to VM assignments"</strong> in the <strong>System Commands</strong> Discourse category was posted by <strong>23f2003636</strong> on <strong>2025-05-15</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 6</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>System Commands</strong> Discourse category, the <strong>solved</strong> topic <strong>"Query regarding permission to use man command during oppe on 13th dec"</strong> (posted by <strong>24f3002449</strong> on <strong>2025-12-12</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 7</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">top answer author</span>
+      </div>
+      <p class="q-text">Among <strong>solved</strong> topics in the <strong>System Commands</strong> Discourse category between <strong>2025-01-01</strong> and <strong>2025-09-30</strong> (inclusive), which username had the most posts marked as the accepted answer? Provide the exact username.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 8</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">top liked user</span>
+      </div>
+      <p class="q-text">Among all posts in <strong>solved</strong> topics in the <strong>System Commands</strong> Discourse category between <strong>2025-01-01</strong> and <strong>2025-09-30</strong> (inclusive), which username accumulated the most total likes? Provide the exact username.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 9</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Ga-4 q3"</strong> in the <strong>System Commands</strong> Discourse category was posted by <strong>22f2000223</strong> on <strong>2025-02-10</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 10</span>
+        <span class="q-theme">System Commands</span>
+        <span class="q-type">top liked user</span>
+      </div>
+      <p class="q-text">Among all posts in <strong>solved</strong> topics in the <strong>System Commands</strong> Discourse category between <strong>2025-04-01</strong> and <strong>2025-12-31</strong> (inclusive), which username accumulated the most total likes? Provide the exact username.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 11</span>
+        <span class="q-theme">Programming in Python</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Programming in Python</strong> Discourse category, the <strong>solved</strong> topic <strong>"Duplicate Assignment in Week 7?"</strong> (posted by <strong>wisedev</strong> on <strong>2025-02-23</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 12</span>
+        <span class="q-theme">Programming in Python</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Programming in Python</strong> Discourse category, the <strong>solved</strong> topic <strong>"OPPE 1 time slot difference between given meet link and starting of exam"</strong> (posted by <strong>25f2008575</strong> on <strong>2025-11-08</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 13</span>
+        <span class="q-theme">Programming in Python</span>
+        <span class="q-type">top liked user</span>
+      </div>
+      <p class="q-text">Among all posts in <strong>solved</strong> topics in the <strong>Programming in Python</strong> Discourse category between <strong>2025-01-01</strong> and <strong>2025-09-30</strong> (inclusive), which username accumulated the most total likes? Provide the exact username.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 14</span>
+        <span class="q-theme">Programming in Python</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Programming in Python</strong> Discourse category, the <strong>solved</strong> topic <strong>"Discrepancy in Assignment marks"</strong> (posted by <strong>24f2009031</strong> on <strong>2025-02-28</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 15</span>
+        <span class="q-theme">Programming in Python</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Programming in Python</strong> Discourse category, the <strong>solved</strong> topic <strong>"About python"</strong> (posted by <strong>23f2003367</strong> on <strong>2025-08-04</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 16</span>
+        <span class="q-theme">Programming in Python</span>
+        <span class="q-type">aggregate likes</span>
+      </div>
+      <p class="q-text">Considering only <strong>solved</strong> topics in the <strong>Programming in Python</strong> Discourse category, what is the total number of likes received across all posts between <strong>2025-07-01</strong> and <strong>2025-09-30</strong> (inclusive)?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 17</span>
+        <span class="q-theme">Programming in Python</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Programming in Python</strong> Discourse category, the <strong>solved</strong> topic <strong>"Fail in OPPE"</strong> (posted by <strong>24f3001868</strong> on <strong>2025-04-05</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 18</span>
+        <span class="q-theme">Machine Learning Practices</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"OPPE 1 link access denied"</strong> in the <strong>Machine Learning Practices</strong> Discourse category was posted by <strong>23f2000790</strong> on <strong>2025-07-18</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 19</span>
+        <span class="q-theme">Machine Learning Practices</span>
+        <span class="q-type">total posts</span>
+      </div>
+      <p class="q-text">Considering only <strong>solved</strong> topics in the <strong>Machine Learning Practices</strong> Discourse category, what is the total number of posts (including original posts and all replies) created between <strong>2025-01-01</strong> and <strong>2025-06-30</strong> (inclusive)?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 20</span>
+        <span class="q-theme">Machine Learning Practices</span>
+        <span class="q-type">aggregate likes</span>
+      </div>
+      <p class="q-text">Considering only <strong>solved</strong> topics in the <strong>Machine Learning Practices</strong> Discourse category, what is the total number of likes received across all posts between <strong>2025-01-01</strong> and <strong>2025-06-30</strong> (inclusive)?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 21</span>
+        <span class="q-theme">Machine Learning Practices</span>
+        <span class="q-type">top replier</span>
+      </div>
+      <p class="q-text">Among all replies (non-original posts) in <strong>solved</strong> topics in the <strong>Machine Learning Practices</strong> Discourse category, created between <strong>2026-01-01</strong> and <strong>2026-04-30</strong> (inclusive), which username posted the most replies? Provide the exact username.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 22</span>
+        <span class="q-theme">Machine Learning Practices</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"MLP Project Statement"</strong> in the <strong>Machine Learning Practices</strong> Discourse category was posted by <strong>S.Vignesh</strong> on <strong>2025-12-24</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 23</span>
+        <span class="q-theme">Statistics for Data Science II</span>
+        <span class="q-type">aggregate likes</span>
+      </div>
+      <p class="q-text">Considering only <strong>solved</strong> topics in the <strong>Statistics for Data Science II</strong> Discourse category, what is the total number of likes received across all posts between <strong>2025-04-01</strong> and <strong>2025-12-31</strong> (inclusive)?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 24</span>
+        <span class="q-theme">Statistics for Data Science II</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"My Answer is not matching"</strong> in the <strong>Statistics for Data Science II</strong> Discourse category was posted by <strong>Deepayan</strong> on <strong>2025-07-17</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 25</span>
+        <span class="q-theme">Statistics for Data Science II</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Statistics for Data Science II</strong> Discourse category, the <strong>solved</strong> topic <strong>"Statistics 2 - Extra Activity 2 - inconsistent peer review grading"</strong> (posted by <strong>Preethy</strong> on <strong>2025-10-20</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 26</span>
+        <span class="q-theme">Statistics for Data Science II</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Statistics for Data Science II</strong> Discourse category, the <strong>solved</strong> topic <strong>"Week 8 activity 8.1 last question"</strong> (posted by <strong>25f2008175</strong> on <strong>2025-11-14</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 27</span>
+        <span class="q-theme">Machine Learning Techniques</span>
+        <span class="q-type">unique creators</span>
+      </div>
+      <p class="q-text">Among <strong>solved</strong> topics in the <strong>Machine Learning Techniques</strong> Discourse category created between <strong>2025-01-01</strong> and <strong>2025-03-31</strong> (inclusive), how many unique users started a new topic (as the original poster)?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 28</span>
+        <span class="q-theme">Machine Learning Techniques</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Machine Learning Techniques</strong> Discourse category, the <strong>solved</strong> topic <strong>"Week 2 Tutorials Q2"</strong> (posted by <strong>21f2001357</strong> on <strong>2025-05-23</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 29</span>
+        <span class="q-theme">Machine Learning Techniques</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"MLT AQ 1.3 Question 3"</strong> in the <strong>Machine Learning Techniques</strong> Discourse category was posted by <strong>Moneshwer</strong> on <strong>2025-05-17</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 30</span>
+        <span class="q-theme">Machine Learning Techniques</span>
+        <span class="q-type">tag count</span>
+      </div>
+      <p class="q-text">Among <strong>solved</strong> topics in the <strong>Machine Learning Techniques</strong> Discourse category created between <strong>2025-07-01</strong> and <strong>2025-09-30</strong> (inclusive), how many were tagged with <strong>'diploma-level'</strong>?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 31</span>
+        <span class="q-theme">Database Management Systems</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Postgre SQL database loading error"</strong> in the <strong>Database Management Systems</strong> Discourse category was posted by <strong>23f1001696</strong> on <strong>2025-05-20</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 32</span>
+        <span class="q-theme">Database Management Systems</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Database Management Systems</strong> Discourse category, the <strong>solved</strong> topic <strong>"Request for discussion"</strong> (posted by <strong>25f2002901</strong> on <strong>2026-04-14</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 33</span>
+        <span class="q-theme">Database Management Systems</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Database Management Systems</strong> Discourse category, the <strong>solved</strong> topic <strong>"ET Dec22 2024"</strong> (posted by <strong>24f3002972</strong> on <strong>2025-08-27</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 34</span>
+        <span class="q-theme">Tools in Data Science</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Bonus Activity [TDS Sep 2025]"</strong> in the <strong>Tools in Data Science</strong> Discourse category was posted by <strong>Jivraj</strong> on <strong>2025-12-16</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 35</span>
+        <span class="q-theme">Tools in Data Science</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Tools in Data Science</strong> Discourse category, the <strong>solved</strong> topic <strong>"Open ai keyerror 429"</strong> (posted by <strong>poonam.gupta</strong> on <strong>2026-03-10</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 36</span>
+        <span class="q-theme">Tools in Data Science</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Tools in Data Science</strong> Discourse category, the <strong>solved</strong> topic <strong>"Reg TDS P2 scores"</strong> (posted by <strong>23f1000922</strong> on <strong>2025-12-19</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 37</span>
+        <span class="q-theme">Modern Application Development I</span>
+        <span class="q-type">top answer author</span>
+      </div>
+      <p class="q-text">Among <strong>solved</strong> topics in the <strong>Modern Application Development I</strong> Discourse category between <strong>2025-07-01</strong> and <strong>2025-09-30</strong> (inclusive), which username had the most posts marked as the accepted answer? Provide the exact username.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 38</span>
+        <span class="q-theme">Modern Application Development I</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Modern Application Development I</strong> Discourse category, the <strong>solved</strong> topic <strong>"Doubt in PA(Week - 1) qn"</strong> (posted by <strong>24f2004744</strong> on <strong>2025-10-20</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 39</span>
+        <span class="q-theme">Modern Application Development I</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Modern Application Development I</strong> Discourse category, the <strong>solved</strong> topic <strong>"Assignment Issue"</strong> (posted by <strong>_dark_coder</strong> on <strong>2025-05-21</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 40</span>
+        <span class="q-theme">Mathematics for Data Science II</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Mathematics 2 Extra Activity 2"</strong> in the <strong>Mathematics for Data Science II</strong> Discourse category was posted by <strong>25f2005915</strong> on <strong>2026-03-18</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 41</span>
+        <span class="q-theme">Mathematics for Data Science II</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Mathematics for Data Science II</strong> Discourse category, the <strong>solved</strong> topic <strong>"Vector spaces: How to check if vectors are closed under addition and multiplication"</strong> (posted by <strong>onu</strong> on <strong>2026-04-06</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 42</span>
+        <span class="q-theme">Mathematics for Data Science II</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Whats wrong with my interpretation of AQ1.3 Q7"</strong> in the <strong>Mathematics for Data Science II</strong> Discourse category was posted by <strong>24f2006186</strong> on <strong>2025-01-19</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 43</span>
+        <span class="q-theme">Programming Concepts using Java</span>
+        <span class="q-type">tag count compound</span>
+      </div>
+      <p class="q-text">Among <strong>solved</strong> topics in the <strong>Programming Concepts using Java</strong> Discourse category created between <strong>2025-04-01</strong> and <strong>2025-06-30</strong> (inclusive), how many were tagged with <strong>'diploma-level'</strong>? Return your answer as <strong>&lt;count&gt;-&lt;latest_topic_id&gt;</strong>, where <strong>latest_topic_id</strong> is the topic ID of the most recently created matching topic.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 44</span>
+        <span class="q-theme">Programming Concepts using Java</span>
+        <span class="q-type">accepted post id</span>
+      </div>
+      <p class="q-text">In the <strong>Programming Concepts using Java</strong> Discourse category, the <strong>solved</strong> topic <strong>"OPE-1 and Ope-2 Syllabus"</strong> (posted by <strong>22f3003226</strong> on <strong>2025-06-25</strong>) has an accepted answer. What is the <strong>post ID</strong> (numeric) of that accepted answer post?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 45</span>
+        <span class="q-theme">Machine Learning Foundations</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Quiz 1 doubt"</strong> in the <strong>Machine Learning Foundations</strong> Discourse category was posted by <strong>24f3003508</strong> on <strong>2025-11-18</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 46</span>
+        <span class="q-theme">Machine Learning Foundations</span>
+        <span class="q-type">top replier</span>
+      </div>
+      <p class="q-text">Among all replies (non-original posts) in <strong>solved</strong> topics in the <strong>Machine Learning Foundations</strong> Discourse category, created between <strong>2025-04-01</strong> and <strong>2025-12-31</strong> (inclusive), which username posted the most replies? Provide the exact username.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 47</span>
+        <span class="q-theme">Programming, Data Structures and Algorithms</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"PDSA and other subjects textbooks?"</strong> in the <strong>Programming, Data Structures and Algorithms</strong> Discourse category was posted by <strong>24f2000918</strong> on <strong>2025-05-10</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 48</span>
+        <span class="q-theme">Programming, Data Structures and Algorithms</span>
+        <span class="q-type">tag count</span>
+      </div>
+      <p class="q-text">Among <strong>solved</strong> topics in the <strong>Programming, Data Structures and Algorithms</strong> Discourse category created between <strong>2026-01-01</strong> and <strong>2026-04-30</strong> (inclusive), how many were tagged with <strong>'clarification'</strong>?</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 49</span>
+        <span class="q-theme">Modern Application Development II</span>
+        <span class="q-type">reply count compound</span>
+      </div>
+      <p class="q-text">The <strong>solved</strong> topic titled <strong>"Regarding lack of proper procedure followed after End Term"</strong> in the <strong>Modern Application Development II</strong> Discourse category was posted by <strong>Madhur.S</strong> on <strong>2025-04-17</strong>. How many replies (excluding the original post) does this topic have? Return your answer as <strong>&lt;reply_count&gt;-&lt;latest_reply_post_id&gt;</strong>, where <strong>latest_reply_post_id</strong> is the post ID of the most recent reply in that topic. Count only posts created before <strong>2026-12-31T23:59:59Z</strong>.</p>
+    </div>
+  
+    <div class="question-item">
+      <div class="q-header">
+        <span class="q-num">Task 50</span>
+        <span class="q-theme">English II</span>
+        <span class="q-type">top replier</span>
+      </div>
+      <p class="q-text">Among all replies (non-original posts) in <strong>solved</strong> topics in the <strong>English II</strong> Discourse category, created between <strong>2025-07-01</strong> and <strong>2025-12-31</strong> (inclusive), which username posted the most replies? Provide the exact username.</p>
+    </div>
+  </div>
+      <div class="api-note">
+        <strong>Tip:</strong> Use the Discourse JSON API to efficiently extract data. For example:<br>
+        <code>https://discourse.onlinedegree.iitm.ac.in/search.json?q=category:sc-kb&page=1</code><br>
+        <code>https://discourse.onlinedegree.iitm.ac.in/t/{topic_id}.json</code><br>
+        A good workflow is to fetch all solved topics for one category, store the topic JSON responses locally,
+        compute reusable per-topic fields first (reply count, latest reply post ID, accepted answer post ID,
+        topic date, tags, like totals), and then derive the final answers from that cached dataset.
+      </div>
+    </div>
+  </body>
+</html>

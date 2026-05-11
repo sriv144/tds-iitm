@@ -1,0 +1,439 @@
+[
+  {
+    "num": 1,
+    "theme": "System Commands",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"ET doubt - syllabus\" in the System Commands Discourse category was posted by Vigneshwar_2006 on 2025-12-16 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "ET doubt - syllabus",
+    "poster": "Vigneshwar_2006",
+    "date": "2025-12-16"
+  },
+  {
+    "num": 2,
+    "theme": "System Commands",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Do I have to give execution permission before running synchro eval?\" in the System Commands Discourse category was posted by SarthakJalota on 2026-02-11 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Do I have to give execution permission before running synchro eval?",
+    "poster": "SarthakJalota",
+    "date": "2026-02-11"
+  },
+  {
+    "num": 3,
+    "theme": "System Commands",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Clarification Needed on OPPE Score\" in the System Commands Discourse category was posted by kingmancheste on 2025-08-19 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Clarification Needed on OPPE Score",
+    "poster": "kingmancheste",
+    "date": "2025-08-19"
+  },
+  {
+    "num": 4,
+    "theme": "System Commands",
+    "type": "accepted post id",
+    "text": "In the System Commands Discourse category, the solved topic \"Please share the command for checking the test cases in oppe\" (posted by 25dp1000034 on 2025-08-15 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Please share the command for checking the test cases in oppe",
+    "poster": "25dp1000034",
+    "date": "2025-08-15"
+  },
+  {
+    "num": 5,
+    "theme": "System Commands",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Related to VM assignments\" in the System Commands Discourse category was posted by 23f2003636 on 2025-05-15 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Related to VM assignments",
+    "poster": "23f2003636",
+    "date": "2025-05-15"
+  },
+  {
+    "num": 6,
+    "theme": "System Commands",
+    "type": "accepted post id",
+    "text": "In the System Commands Discourse category, the solved topic \"Query regarding permission to use man command during oppe on 13th dec\" (posted by 24f3002449 on 2025-12-12 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Query regarding permission to use man command during oppe on 13th dec",
+    "poster": "24f3002449",
+    "date": "2025-12-12"
+  },
+  {
+    "num": 7,
+    "theme": "System Commands",
+    "type": "top answer author",
+    "text": "Among solved topics in the System Commands Discourse category between 2025-01-01 and 2025-09-30 (inclusive), which username had the most posts marked as the accepted answer? Provide the exact username.",
+    "start": "2025-01-01",
+    "end": "2025-09-30"
+  },
+  {
+    "num": 8,
+    "theme": "System Commands",
+    "type": "top liked user",
+    "text": "Among all posts in solved topics in the System Commands Discourse category between 2025-01-01 and 2025-09-30 (inclusive), which username accumulated the most total likes? Provide the exact username.",
+    "start": "2025-01-01",
+    "end": "2025-09-30"
+  },
+  {
+    "num": 9,
+    "theme": "System Commands",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Ga-4 q3\" in the System Commands Discourse category was posted by 22f2000223 on 2025-02-10 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Ga-4 q3",
+    "poster": "22f2000223",
+    "date": "2025-02-10"
+  },
+  {
+    "num": 10,
+    "theme": "System Commands",
+    "type": "top liked user",
+    "text": "Among all posts in solved topics in the System Commands Discourse category between 2025-04-01 and 2025-12-31 (inclusive), which username accumulated the most total likes? Provide the exact username.",
+    "start": "2025-04-01",
+    "end": "2025-12-31"
+  },
+  {
+    "num": 11,
+    "theme": "Programming in Python",
+    "type": "accepted post id",
+    "text": "In the Programming in Python Discourse category, the solved topic \"Duplicate Assignment in Week 7?\" (posted by wisedev on 2025-02-23 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Duplicate Assignment in Week 7?",
+    "poster": "wisedev",
+    "date": "2025-02-23"
+  },
+  {
+    "num": 12,
+    "theme": "Programming in Python",
+    "type": "accepted post id",
+    "text": "In the Programming in Python Discourse category, the solved topic \"OPPE 1 time slot difference between given meet link and starting of exam\" (posted by 25f2008575 on 2025-11-08 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "OPPE 1 time slot difference between given meet link and starting of exam",
+    "poster": "25f2008575",
+    "date": "2025-11-08"
+  },
+  {
+    "num": 13,
+    "theme": "Programming in Python",
+    "type": "top liked user",
+    "text": "Among all posts in solved topics in the Programming in Python Discourse category between 2025-01-01 and 2025-09-30 (inclusive), which username accumulated the most total likes? Provide the exact username.",
+    "start": "2025-01-01",
+    "end": "2025-09-30"
+  },
+  {
+    "num": 14,
+    "theme": "Programming in Python",
+    "type": "accepted post id",
+    "text": "In the Programming in Python Discourse category, the solved topic \"Discrepancy in Assignment marks\" (posted by 24f2009031 on 2025-02-28 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Discrepancy in Assignment marks",
+    "poster": "24f2009031",
+    "date": "2025-02-28"
+  },
+  {
+    "num": 15,
+    "theme": "Programming in Python",
+    "type": "accepted post id",
+    "text": "In the Programming in Python Discourse category, the solved topic \"About python\" (posted by 23f2003367 on 2025-08-04 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "About python",
+    "poster": "23f2003367",
+    "date": "2025-08-04"
+  },
+  {
+    "num": 16,
+    "theme": "Programming in Python",
+    "type": "aggregate likes",
+    "text": "Considering only solved topics in the Programming in Python Discourse category, what is the total number of likes received across all posts between 2025-07-01 and 2025-09-30 (inclusive)?",
+    "start": "2025-07-01",
+    "end": "2025-09-30"
+  },
+  {
+    "num": 17,
+    "theme": "Programming in Python",
+    "type": "accepted post id",
+    "text": "In the Programming in Python Discourse category, the solved topic \"Fail in OPPE\" (posted by 24f3001868 on 2025-04-05 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Fail in OPPE",
+    "poster": "24f3001868",
+    "date": "2025-04-05"
+  },
+  {
+    "num": 18,
+    "theme": "Machine Learning Practices",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"OPPE 1 link access denied\" in the Machine Learning Practices Discourse category was posted by 23f2000790 on 2025-07-18 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "OPPE 1 link access denied",
+    "poster": "23f2000790",
+    "date": "2025-07-18"
+  },
+  {
+    "num": 19,
+    "theme": "Machine Learning Practices",
+    "type": "total posts",
+    "text": "Considering only solved topics in the Machine Learning Practices Discourse category, what is the total number of posts (including original posts and all replies) created between 2025-01-01 and 2025-06-30 (inclusive)?",
+    "start": "2025-01-01",
+    "end": "2025-06-30"
+  },
+  {
+    "num": 20,
+    "theme": "Machine Learning Practices",
+    "type": "aggregate likes",
+    "text": "Considering only solved topics in the Machine Learning Practices Discourse category, what is the total number of likes received across all posts between 2025-01-01 and 2025-06-30 (inclusive)?",
+    "start": "2025-01-01",
+    "end": "2025-06-30"
+  },
+  {
+    "num": 21,
+    "theme": "Machine Learning Practices",
+    "type": "top replier",
+    "text": "Among all replies (non-original posts) in solved topics in the Machine Learning Practices Discourse category, created between 2026-01-01 and 2026-04-30 (inclusive), which username posted the most replies? Provide the exact username.",
+    "start": "2026-01-01",
+    "end": "2026-04-30"
+  },
+  {
+    "num": 22,
+    "theme": "Machine Learning Practices",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"MLP Project Statement\" in the Machine Learning Practices Discourse category was posted by S.Vignesh on 2025-12-24 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "MLP Project Statement",
+    "poster": "S.Vignesh",
+    "date": "2025-12-24"
+  },
+  {
+    "num": 23,
+    "theme": "Statistics for Data Science II",
+    "type": "aggregate likes",
+    "text": "Considering only solved topics in the Statistics for Data Science II Discourse category, what is the total number of likes received across all posts between 2025-04-01 and 2025-12-31 (inclusive)?",
+    "start": "2025-04-01",
+    "end": "2025-12-31"
+  },
+  {
+    "num": 24,
+    "theme": "Statistics for Data Science II",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"My Answer is not matching\" in the Statistics for Data Science II Discourse category was posted by Deepayan on 2025-07-17 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "My Answer is not matching",
+    "poster": "Deepayan",
+    "date": "2025-07-17"
+  },
+  {
+    "num": 25,
+    "theme": "Statistics for Data Science II",
+    "type": "accepted post id",
+    "text": "In the Statistics for Data Science II Discourse category, the solved topic \"Statistics 2 - Extra Activity 2 - inconsistent peer review grading\" (posted by Preethy on 2025-10-20 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Statistics 2 - Extra Activity 2 - inconsistent peer review grading",
+    "poster": "Preethy",
+    "date": "2025-10-20"
+  },
+  {
+    "num": 26,
+    "theme": "Statistics for Data Science II",
+    "type": "accepted post id",
+    "text": "In the Statistics for Data Science II Discourse category, the solved topic \"Week 8 activity 8.1 last question\" (posted by 25f2008175 on 2025-11-14 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Week 8 activity 8.1 last question",
+    "poster": "25f2008175",
+    "date": "2025-11-14"
+  },
+  {
+    "num": 27,
+    "theme": "Machine Learning Techniques",
+    "type": "unique creators",
+    "text": "Among solved topics in the Machine Learning Techniques Discourse category created between 2025-01-01 and 2025-03-31 (inclusive), how many unique users started a new topic (as the original poster)?",
+    "start": "2025-01-01",
+    "end": "2025-03-31"
+  },
+  {
+    "num": 28,
+    "theme": "Machine Learning Techniques",
+    "type": "accepted post id",
+    "text": "In the Machine Learning Techniques Discourse category, the solved topic \"Week 2 Tutorials Q2\" (posted by 21f2001357 on 2025-05-23 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Week 2 Tutorials Q2",
+    "poster": "21f2001357",
+    "date": "2025-05-23"
+  },
+  {
+    "num": 29,
+    "theme": "Machine Learning Techniques",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"MLT AQ 1.3 Question 3\" in the Machine Learning Techniques Discourse category was posted by Moneshwer on 2025-05-17 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "MLT AQ 1.3 Question 3",
+    "poster": "Moneshwer",
+    "date": "2025-05-17"
+  },
+  {
+    "num": 30,
+    "theme": "Machine Learning Techniques",
+    "type": "tag count",
+    "text": "Among solved topics in the Machine Learning Techniques Discourse category created between 2025-07-01 and 2025-09-30 (inclusive), how many were tagged with 'diploma-level' ?",
+    "start": "2025-07-01",
+    "end": "2025-09-30",
+    "tag": "diploma-level"
+  },
+  {
+    "num": 31,
+    "theme": "Database Management Systems",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Postgre SQL database loading error\" in the Database Management Systems Discourse category was posted by 23f1001696 on 2025-05-20 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Postgre SQL database loading error",
+    "poster": "23f1001696",
+    "date": "2025-05-20"
+  },
+  {
+    "num": 32,
+    "theme": "Database Management Systems",
+    "type": "accepted post id",
+    "text": "In the Database Management Systems Discourse category, the solved topic \"Request for discussion\" (posted by 25f2002901 on 2026-04-14 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Request for discussion",
+    "poster": "25f2002901",
+    "date": "2026-04-14"
+  },
+  {
+    "num": 33,
+    "theme": "Database Management Systems",
+    "type": "accepted post id",
+    "text": "In the Database Management Systems Discourse category, the solved topic \"ET Dec22 2024\" (posted by 24f3002972 on 2025-08-27 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "ET Dec22 2024",
+    "poster": "24f3002972",
+    "date": "2025-08-27"
+  },
+  {
+    "num": 34,
+    "theme": "Tools in Data Science",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Bonus Activity [TDS Sep 2025]\" in the Tools in Data Science Discourse category was posted by Jivraj on 2025-12-16 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Bonus Activity [TDS Sep 2025]",
+    "poster": "Jivraj",
+    "date": "2025-12-16"
+  },
+  {
+    "num": 35,
+    "theme": "Tools in Data Science",
+    "type": "accepted post id",
+    "text": "In the Tools in Data Science Discourse category, the solved topic \"Open ai keyerror 429\" (posted by poonam.gupta on 2026-03-10 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Open ai keyerror 429",
+    "poster": "poonam.gupta",
+    "date": "2026-03-10"
+  },
+  {
+    "num": 36,
+    "theme": "Tools in Data Science",
+    "type": "accepted post id",
+    "text": "In the Tools in Data Science Discourse category, the solved topic \"Reg TDS P2 scores\" (posted by 23f1000922 on 2025-12-19 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Reg TDS P2 scores",
+    "poster": "23f1000922",
+    "date": "2025-12-19"
+  },
+  {
+    "num": 37,
+    "theme": "Modern Application Development I",
+    "type": "top answer author",
+    "text": "Among solved topics in the Modern Application Development I Discourse category between 2025-07-01 and 2025-09-30 (inclusive), which username had the most posts marked as the accepted answer? Provide the exact username.",
+    "start": "2025-07-01",
+    "end": "2025-09-30"
+  },
+  {
+    "num": 38,
+    "theme": "Modern Application Development I",
+    "type": "accepted post id",
+    "text": "In the Modern Application Development I Discourse category, the solved topic \"Doubt in PA(Week - 1) qn\" (posted by 24f2004744 on 2025-10-20 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Doubt in PA(Week - 1) qn",
+    "poster": "24f2004744",
+    "date": "2025-10-20"
+  },
+  {
+    "num": 39,
+    "theme": "Modern Application Development I",
+    "type": "accepted post id",
+    "text": "In the Modern Application Development I Discourse category, the solved topic \"Assignment Issue\" (posted by _dark_coder on 2025-05-21 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Assignment Issue",
+    "poster": "_dark_coder",
+    "date": "2025-05-21"
+  },
+  {
+    "num": 40,
+    "theme": "Mathematics for Data Science II",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Mathematics 2 Extra Activity 2\" in the Mathematics for Data Science II Discourse category was posted by 25f2005915 on 2026-03-18 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Mathematics 2 Extra Activity 2",
+    "poster": "25f2005915",
+    "date": "2026-03-18"
+  },
+  {
+    "num": 41,
+    "theme": "Mathematics for Data Science II",
+    "type": "accepted post id",
+    "text": "In the Mathematics for Data Science II Discourse category, the solved topic \"Vector spaces: How to check if vectors are closed under addition and multiplication\" (posted by onu on 2026-04-06 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "Vector spaces: How to check if vectors are closed under addition and multiplication",
+    "poster": "onu",
+    "date": "2026-04-06"
+  },
+  {
+    "num": 42,
+    "theme": "Mathematics for Data Science II",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Whats wrong with my interpretation of AQ1.3 Q7\" in the Mathematics for Data Science II Discourse category was posted by 24f2006186 on 2025-01-19 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Whats wrong with my interpretation of AQ1.3 Q7",
+    "poster": "24f2006186",
+    "date": "2025-01-19"
+  },
+  {
+    "num": 43,
+    "theme": "Programming Concepts using Java",
+    "type": "tag count compound",
+    "text": "Among solved topics in the Programming Concepts using Java Discourse category created between 2025-04-01 and 2025-06-30 (inclusive), how many were tagged with 'diploma-level' ? Return your answer as <count>-<latest_topic_id> , where latest_topic_id is the topic ID of the most recently created matching topic.",
+    "start": "2025-04-01",
+    "end": "2025-06-30",
+    "tag": "diploma-level"
+  },
+  {
+    "num": 44,
+    "theme": "Programming Concepts using Java",
+    "type": "accepted post id",
+    "text": "In the Programming Concepts using Java Discourse category, the solved topic \"OPE-1 and Ope-2 Syllabus\" (posted by 22f3003226 on 2025-06-25 ) has an accepted answer. What is the post ID (numeric) of that accepted answer post?",
+    "title": "OPE-1 and Ope-2 Syllabus",
+    "poster": "22f3003226",
+    "date": "2025-06-25"
+  },
+  {
+    "num": 45,
+    "theme": "Machine Learning Foundations",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Quiz 1 doubt\" in the Machine Learning Foundations Discourse category was posted by 24f3003508 on 2025-11-18 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Quiz 1 doubt",
+    "poster": "24f3003508",
+    "date": "2025-11-18"
+  },
+  {
+    "num": 46,
+    "theme": "Machine Learning Foundations",
+    "type": "top replier",
+    "text": "Among all replies (non-original posts) in solved topics in the Machine Learning Foundations Discourse category, created between 2025-04-01 and 2025-12-31 (inclusive), which username posted the most replies? Provide the exact username.",
+    "start": "2025-04-01",
+    "end": "2025-12-31"
+  },
+  {
+    "num": 47,
+    "theme": "Programming, Data Structures and Algorithms",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"PDSA and other subjects textbooks?\" in the Programming, Data Structures and Algorithms Discourse category was posted by 24f2000918 on 2025-05-10 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "PDSA and other subjects textbooks?",
+    "poster": "24f2000918",
+    "date": "2025-05-10"
+  },
+  {
+    "num": 48,
+    "theme": "Programming, Data Structures and Algorithms",
+    "type": "tag count",
+    "text": "Among solved topics in the Programming, Data Structures and Algorithms Discourse category created between 2026-01-01 and 2026-04-30 (inclusive), how many were tagged with 'clarification' ?",
+    "start": "2026-01-01",
+    "end": "2026-04-30",
+    "tag": "clarification"
+  },
+  {
+    "num": 49,
+    "theme": "Modern Application Development II",
+    "type": "reply count compound",
+    "text": "The solved topic titled \"Regarding lack of proper procedure followed after End Term\" in the Modern Application Development II Discourse category was posted by Madhur.S on 2025-04-17 . How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id> , where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z .",
+    "title": "Regarding lack of proper procedure followed after End Term",
+    "poster": "Madhur.S",
+    "date": "2025-04-17"
+  },
+  {
+    "num": 50,
+    "theme": "English II",
+    "type": "top replier",
+    "text": "Among all replies (non-original posts) in solved topics in the English II Discourse category, created between 2025-07-01 and 2025-12-31 (inclusive), which username posted the most replies? Provide the exact username.",
+    "start": "2025-07-01",
+    "end": "2025-12-31"
+  }
+]

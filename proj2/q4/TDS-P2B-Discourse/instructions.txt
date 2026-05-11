@@ -1,0 +1,58 @@
+Analyse real data from the IIT Madras BS Degree Discourse forum by building a script that fetches, paginates, and aggregates posts across 14 course knowledge-base categories.
+
+Automation is the only path — 50 questions across 14 categories makes manual browsing impractical. You must write a script. This is the point.
+Frozen answers, reproducible results — all answers are based on a snapshot taken on 2026-04-25. Your script must produce deterministic output — exactly what production pipelines require.
+
+Recommended Approach: Discourse JSON API
+Do not manually browse the forum. Use the Discourse JSON API — it is public, well-documented, and returns clean structured data. Here is the recommended pipeline:
+
+Fetch solved topics per category — paginate through all pages until empty:
+GET /filter.json?q=category:<cat>+status:solved&page=0
+GET /filter.json?q=category:<cat>+status:solved&page=1 … and so on.
+Fetch full post data per topic — includes likes, usernames, accepted-answer flag:
+GET /t/<topic_id>.json?page=1
+Paginate through post pages until the response has no more posts.
+Filter by date — use the created_at field on each post/topic.
+Aggregate — count, sum likes, find argmax username, etc. depending on the question type.
+Handle rate limits — add a small delay (e.g. time.sleep(1)) between requests to avoid being throttled.
+💡 Tip: The actions_summary field in each post contains like counts (action id = 2), and the accepted_answer boolean field marks the accepted reply. A reliable approach is: fetch all solved topics for one category, save every topic JSON locally, build a small script that computes reusable per-topic facts first (reply count, accepted post ID, latest reply ID, topic date, tags), and then answer all matching questions from that cached data instead of solving each prompt separately.
+
+About Your 50 Tasks
+You are assigned 50 unique questions spanning all 14 course KB categories. Questions ask for exact statistics — total likes, top contributor username, post IDs, reply counts, or topic counts — for a specific category and time window. Answers must match exactly (usernames are case-insensitive; counts must be exact integers, and some count-style questions may require a compound answer format such as 7-184532 when explicitly requested in the prompt). All data is from solved topics only, scraped with status:solved.
+
+All answers are frozen as of 2026-04-25.
+
+The course and course code mapping
+System Commands - sc-kb
+Programming in Python - python-kb
+Machine Learning Practices - mlp-kb
+Statistics for Data Science II - stats2-kb
+Machine Learning Techniques - mlt-kb
+Database Management Systems - dbms-kb
+Tools in Data Science - tds-kb
+Modern Application Development I - mad1-kb
+Mathematics for Data Science II - maths2-kb
+Programming Concepts using Java - java-kb
+Machine Learning Foundations - mlf-kb
+Programming, Data Structures and Algorithms - pdsa-kb
+Modern Application Development II - mad2-kb
+English II - english2-kb
+
+Tip: Use the Discourse JSON API to efficiently extract data. For example:
+https://discourse.onlinedegree.iitm.ac.in/search.json?q=category:sc-kb&page=1
+https://discourse.onlinedegree.iitm.ac.in/t/{topic_id}.json
+A good workflow is to fetch all solved topics for one category, store the topic JSON responses locally, compute reusable per-topic fields first (reply count, latest reply post ID, accepted answer post ID, topic date, tags, like totals), and then derive the final answers from that cached dataset.
+
+answers.json format
+{
+  "task1": "847",
+  "task2": "s.anand",
+  "task3": "7-184532",
+  ...
+  "task50": "7484"
+}
+
+So have a scrapper.py or fetcher.py in this root `discourse_tasks_q4` directory. That scrapes / fetches and dumps the things required to perform the tasks.
+THE TASKS ARE IN THE `tasks.txt` FILE.
+
+and then have a answers.py that uses the dumped data and answers the questions. It should write the answers in a json file named answers.json.

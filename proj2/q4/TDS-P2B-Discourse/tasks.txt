@@ -1,0 +1,259 @@
+format
+```
+Task number
+Course Name
+Type of question
+Actual task to perform
+```
+
+
+
+Task 1
+System Commands
+accepted post id
+In the System Commands Discourse category, the solved topic "Can't modify script.sh file for BPT3" (posted by 25f2005088 on 2026-03-21) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 2
+System Commands
+accepted post id
+In the System Commands Discourse category, the solved topic "SC OPPE helper commands" (posted by Uniqueorbi on 2025-12-05) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 3
+System Commands
+accepted post id
+In the System Commands Discourse category, the solved topic "Query about Re OPPE" (posted by Achyut_K_Sharma on 2025-12-06) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 4
+System Commands
+unique creators
+Among solved topics in the System Commands Discourse category created between 2025-04-01 and 2025-12-31 (inclusive), how many unique users started a new topic (as the original poster)?
+
+Task 5
+System Commands
+unique creators
+Among solved topics in the System Commands Discourse category created between 2025-01-01 and 2025-12-31 (inclusive), how many unique users started a new topic (as the original poster)?
+
+Task 6
+System Commands
+reply count compound
+The solved topic titled "ET doubt - syllabus" in the System Commands Discourse category was posted by Vigneshwar_2006 on 2025-12-16. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 7
+System Commands
+unique creators
+Among solved topics in the System Commands Discourse category created between 2025-07-01 and 2025-09-30 (inclusive), how many unique users started a new topic (as the original poster)?
+
+Task 8
+System Commands
+reply count compound
+The solved topic titled "Clarification Regarding Environment Setup for System Commands Course" in the System Commands Discourse category was posted by aw_iitmdsa24F on 2026-02-26. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 9
+System Commands
+accepted post id
+In the System Commands Discourse category, the solved topic "Oppe exam link" (posted by 24f2000759 on 2025-12-06) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 10
+System Commands
+accepted post id
+In the System Commands Discourse category, the solved topic "Not able to acces VM" (posted by 21f3001312 on 2025-07-18) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 11
+Programming in Python
+tag count
+Among solved topics in the Programming in Python Discourse category created between 2025-01-01 and 2025-09-30 (inclusive), how many were tagged with 'foundation-level'?
+
+Task 12
+Programming in Python
+reply count compound
+The solved topic titled "OPPE-1 Exam link?" in the Programming in Python Discourse category was posted by 25f2000510 on 2026-04-05. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 13
+Programming in Python
+accepted post id
+In the Programming in Python Discourse category, the solved topic "When can i see he OPPe1 test results?" (posted by Sriya on 2025-11-12) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 14
+Programming in Python
+top liked user
+Among all posts in solved topics in the Programming in Python Discourse category between 2025-01-01 and 2025-09-30 (inclusive), which username accumulated the most total likes? Provide the exact username.
+
+Task 15
+Programming in Python
+accepted post id
+In the Programming in Python Discourse category, the solved topic "How much marks will we get for passsing 3/4 public cases and failing in privates case or if i passed 1 private case in a 20 marks question?" (posted by 24f2005631 on 2025-12-14) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 16
+Programming in Python
+accepted post id
+In the Programming in Python Discourse category, the solved topic "Ga2, q29" (posted by 24f3002643 on 2025-05-30) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 17
+Programming in Python
+top liked user
+Among all posts in solved topics in the Programming in Python Discourse category between 2025-07-01 and 2025-09-30 (inclusive), which username accumulated the most total likes? Provide the exact username.
+
+Task 18
+Machine Learning Practices
+accepted post id
+In the Machine Learning Practices Discourse category, the solved topic "OPPE instructions doubt" (posted by Anushka on 2025-07-18) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 19
+Machine Learning Practices
+aggregate likes
+Considering only solved topics in the Machine Learning Practices Discourse category, what is the total number of likes received across all posts between 2025-04-01 and 2025-06-30 (inclusive)?
+
+Task 20
+Machine Learning Practices
+reply count compound
+The solved topic titled "Oppe 1 syllabus - mlp" in the Machine Learning Practices Discourse category was posted by Jessica05 on 2025-10-28. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 21
+Machine Learning Practices
+accepted post id
+In the Machine Learning Practices Discourse category, the solved topic "MLP Re OPPE" (posted by Sree0101 on 2025-11-10) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 22
+Machine Learning Practices
+reply count compound
+The solved topic titled "MLP OPPE 1 FAQs" in the Machine Learning Practices Discourse category was posted by 23f2004752 on 2025-02-08. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 23
+Statistics for Data Science II
+total posts
+Considering only solved topics in the Statistics for Data Science II Discourse category, what is the total number of posts (including original posts and all replies) created between 2025-04-01 and 2025-06-30 (inclusive)?
+
+Task 24
+Statistics for Data Science II
+accepted post id
+In the Statistics for Data Science II Discourse category, the solved topic "Request for Consideration of Marks for Question 12 - End Term Exam" (posted by engrjahangiralam on 2025-12-23) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 25
+Statistics for Data Science II
+accepted post id
+In the Statistics for Data Science II Discourse category, the solved topic "Change Wrong Peer Review grades on Extra Activity 2" (posted by harendra on 2025-10-23) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 26
+Statistics for Data Science II
+total posts
+Considering only solved topics in the Statistics for Data Science II Discourse category, what is the total number of posts (including original posts and all replies) created between 2026-01-01 and 2026-04-30 (inclusive)?
+
+Task 27
+Machine Learning Techniques
+reply count compound
+The solved topic titled "Week 9 Programming Assignment due date passed before GA" in the Machine Learning Techniques Discourse category was posted by Yashvi on 2025-03-20. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 28
+Machine Learning Techniques
+reply count compound
+The solved topic titled "Doubt in MLT Week 1 Programming Assignment Q5" in the Machine Learning Techniques Discourse category was posted by 24f2002505 on 2026-02-19. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 29
+Machine Learning Techniques
+aggregate likes
+Considering only solved topics in the Machine Learning Techniques Discourse category, what is the total number of likes received across all posts between 2025-07-01 and 2025-09-30 (inclusive)?
+
+Task 30
+Machine Learning Techniques
+reply count compound
+The solved topic titled "MLT Sessions" in the Machine Learning Techniques Discourse category was posted by 23f3004014 on 2025-05-22. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 31
+Database Management Systems
+accepted post id
+In the Database Management Systems Discourse category, the solved topic "Dbms pyq Dec2023" (posted by sagnik538 on 2025-04-07) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 32
+Database Management Systems
+top answer author
+Among solved topics in the Database Management Systems Discourse category between 2025-01-01 and 2025-06-30 (inclusive), which username had the most posts marked as the accepted answer? Provide the exact username.
+
+Task 33
+Database Management Systems
+accepted post id
+In the Database Management Systems Discourse category, the solved topic "Doubt regarding SQL Query Graded Assignment" (posted by Sriam_34 on 2025-05-20) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 34
+Tools in Data Science
+accepted post id
+In the Tools in Data Science Discourse category, the solved topic "GA1 Question 3" (posted by 23f2001277 on 2026-02-15) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 35
+Tools in Data Science
+reply count compound
+The solved topic titled "GA 6 released?" in the Tools in Data Science Discourse category was posted by 22f3000812 on 2025-07-05. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 36
+Tools in Data Science
+tag count
+Among solved topics in the Tools in Data Science Discourse category created between 2025-01-01 and 2025-06-30 (inclusive), how many were tagged with 'clarification'?
+
+Task 37
+Modern Application Development I
+reply count compound
+The solved topic titled "Clarification needed on W3 LA" in the Modern Application Development I Discourse category was posted by Gurkirat on 2025-05-27. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 38
+Modern Application Development I
+accepted post id
+In the Modern Application Development I Discourse category, the solved topic "Doubt in MADI MOCK Q13" (posted by 24f2003139 on 2025-11-22) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 39
+Modern Application Development I
+accepted post id
+In the Modern Application Development I Discourse category, the solved topic "Lab Assignment - Week 3 failing cases" (posted by 25f2000906 on 2026-02-26) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 40
+Mathematics for Data Science II
+reply count compound
+The solved topic titled "Doubt on an answer , related to vector space" in the Mathematics for Data Science II Discourse category was posted by 23f2003989 on 2025-08-19. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 41
+Mathematics for Data Science II
+accepted post id
+In the Mathematics for Data Science II Discourse category, the solved topic "Maths 2 2.6 Q8" (posted by Harshit on 2025-01-25) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 42
+Mathematics for Data Science II
+reply count compound
+The solved topic titled "Week 2 AQ2.5: Activity Questions - Question 10" in the Mathematics for Data Science II Discourse category was posted by 24f2007720 on 2025-01-28. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.
+
+Task 43
+Programming Concepts using Java
+aggregate likes
+Considering only solved topics in the Programming Concepts using Java Discourse category, what is the total number of likes received across all posts between 2025-07-01 and 2025-09-30 (inclusive)?
+
+Task 44
+Programming Concepts using Java
+aggregate likes
+Considering only solved topics in the Programming Concepts using Java Discourse category, what is the total number of likes received across all posts between 2025-10-01 and 2025-12-31 (inclusive)?
+
+Task 45
+Machine Learning Foundations
+accepted post id
+In the Machine Learning Foundations Discourse category, the solved topic "Errors in Answer key of MLF weekly graded assignment" (posted by 24f3002700 on 2025-12-16) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 46
+Machine Learning Foundations
+accepted post id
+In the Machine Learning Foundations Discourse category, the solved topic "MLF PYQ Question Id : 640653566409" (posted by 24f2004399 on 2025-08-30) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 47
+Programming, Data Structures and Algorithms
+accepted post id
+In the Programming, Data Structures and Algorithms Discourse category, the solved topic "Mock Quiz 1 Doubt" (posted by Adarsh_8922 on 2026-03-14) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 48
+Programming, Data Structures and Algorithms
+accepted post id
+In the Programming, Data Structures and Algorithms Discourse category, the solved topic "PDSA - OPPE eligibility conditions are very harsh and unreasonable" (posted by 22f3002925 on 2025-05-29) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 49
+Modern Application Development II
+accepted post id
+In the Modern Application Development II Discourse category, the solved topic "Why can I not solve Programming Assignment? If I click on the box where we can type code, It is Unresponsive" (posted by 23f1000944 on 2026-02-07) has an accepted answer. What is the post ID (numeric) of that accepted answer post?
+
+Task 50
+English II
+reply count compound
+The solved topic titled "Week 3 AQ. 3.4 question 4" in the English II Discourse category was posted by 24f1000965 on 2025-02-19. How many replies (excluding the original post) does this topic have? Return your answer as <reply_count>-<latest_reply_post_id>, where latest_reply_post_id is the post ID of the most recent reply in that topic. Count only posts created before 2026-12-31T23:59:59Z.

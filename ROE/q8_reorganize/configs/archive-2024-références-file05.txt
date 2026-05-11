@@ -1,0 +1,10 @@
+category: configs
+
+CONTENT FILES - File 5
+
+This is a test file for the reorganization exercise.
+Path: archive/2024/références/file05.txt
+Category: configs
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.

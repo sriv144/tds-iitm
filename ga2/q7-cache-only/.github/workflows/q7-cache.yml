@@ -1,0 +1,36 @@
+name: Q7 Cache Only
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+jobs:
+  cache-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cache dependencies
+        id: depcache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: cache-7aa4fea
+
+      - name: prime-cache-7aa4fea
+        run: |
+          if [ "${{ steps.depcache.outputs.cache-hit }}" = "true" ]; then
+            echo "cache-hit=true"
+          else
+            echo "cache-hit=false"
+          fi
+
+      - name: Install dependency
+        run: pip install requests==2.32.3
